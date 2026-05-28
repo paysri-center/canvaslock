@@ -1,0 +1,6 @@
+{
+  "name": "CanvasLock",
+  "description": "A SaaS platform to protect and license your Gemini Canvas/AI Studio applications using a secure, credit-based system. Manage projects, generate unique license keys, and monitor usage all in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
